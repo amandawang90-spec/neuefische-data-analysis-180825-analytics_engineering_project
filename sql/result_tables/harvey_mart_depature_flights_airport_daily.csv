@@ -1,0 +1,253 @@
+"airport_code","flight_date","name","city","country","total_planned_departure_flights","total_cancelled_departure_flights","total_diverted_departure_flights","total_actual_departure_flights","total_unique_departure_airplanes","total_unique_departure_airlines","avg_dep_delay"
+CRP,2017-07-28,Corpus Christi International Airport,Corpus Christi,United States,8,1,0,7,8,2,35.8571428571428571
+CRP,2017-07-29,Corpus Christi International Airport,Corpus Christi,United States,5,0,0,5,5,2,-4.0000000000000000
+CRP,2017-07-30,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,2.4285714285714286
+CRP,2017-07-31,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,7,2,3.0000000000000000
+CRP,2017-08-01,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,6,2,-4.1428571428571429
+CRP,2017-08-02,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,5,2,-1.6666666666666667
+CRP,2017-08-03,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,6,2,3.8571428571428571
+CRP,2017-08-04,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,7,2,30.2500000000000000
+CRP,2017-08-05,Corpus Christi International Airport,Corpus Christi,United States,4,1,0,3,3,2,-3.6666666666666667
+CRP,2017-08-06,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,6,3,33.3333333333333333
+CRP,2017-08-07,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,6,2,63.2857142857142857
+CRP,2017-08-08,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,6,2,-6.0000000000000000
+CRP,2017-08-09,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,5,2,1.1666666666666667
+CRP,2017-08-10,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,6,2,13.0000000000000000
+CRP,2017-08-11,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,7,2,-0.50000000000000000000
+CRP,2017-08-12,Corpus Christi International Airport,Corpus Christi,United States,4,0,0,4,3,2,-5.2500000000000000
+CRP,2017-08-13,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,-1.00000000000000000000
+CRP,2017-08-14,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,25.1428571428571429
+CRP,2017-08-15,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,2,-7.7500000000000000
+CRP,2017-08-16,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,-6.7142857142857143
+CRP,2017-08-17,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,-6.1428571428571429
+CRP,2017-08-18,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,0.71428571428571428571
+CRP,2017-08-19,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,6,2,-6.6666666666666667
+CRP,2017-08-20,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,6,2,-8.6666666666666667
+CRP,2017-08-21,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,14.0000000000000000
+CRP,2017-08-22,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,4.2857142857142857
+CRP,2017-08-23,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,-6.1428571428571429
+CRP,2017-08-24,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,2,0.71428571428571428571
+CRP,2017-08-25,Corpus Christi International Airport,Corpus Christi,United States,7,6,0,1,7,2,27.0000000000000000
+CRP,2017-08-26,Corpus Christi International Airport,Corpus Christi,United States,6,6,0,0,4,2,
+CRP,2017-08-27,Corpus Christi International Airport,Corpus Christi,United States,6,6,0,0,4,2,
+CRP,2017-08-28,Corpus Christi International Airport,Corpus Christi,United States,7,7,0,0,3,2,
+CRP,2017-08-29,Corpus Christi International Airport,Corpus Christi,United States,7,5,2,2,5,2,-7.0000000000000000
+CRP,2017-08-30,Corpus Christi International Airport,Corpus Christi,United States,7,7,0,0,4,2,
+CRP,2017-08-31,Corpus Christi International Airport,Corpus Christi,United States,7,7,0,0,3,2,
+CRP,2017-09-01,Corpus Christi International Airport,Corpus Christi,United States,7,7,0,0,5,2,
+CRP,2017-09-02,Corpus Christi International Airport,Corpus Christi,United States,4,4,0,0,3,2,
+CRP,2017-09-03,Corpus Christi International Airport,Corpus Christi,United States,4,1,0,3,3,2,-5.6666666666666667
+CRP,2017-09-04,Corpus Christi International Airport,Corpus Christi,United States,7,2,0,5,5,2,-5.4000000000000000
+CRP,2017-09-05,Corpus Christi International Airport,Corpus Christi,United States,7,0,1,7,7,2,-3.8571428571428571
+CRP,2017-09-06,Corpus Christi International Airport,Corpus Christi,United States,5,1,0,4,4,2,0.00000000000000000000
+CRP,2017-09-07,Corpus Christi International Airport,Corpus Christi,United States,8,1,0,8,8,3,-3.8750000000000000
+CRP,2017-09-08,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,5.3750000000000000
+CRP,2017-09-09,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,6,3,-7.3333333333333333
+CRP,2017-09-10,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,0.28571428571428571429
+CRP,2017-09-11,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,-3.1428571428571429
+CRP,2017-09-12,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-4.6250000000000000
+CRP,2017-09-13,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-6.0000000000000000
+CRP,2017-09-14,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-3.8750000000000000
+CRP,2017-09-15,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-6.1250000000000000
+CRP,2017-09-16,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,6,3,-3.5000000000000000
+CRP,2017-09-17,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,-7.4285714285714286
+CRP,2017-09-18,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,0.57142857142857142857
+CRP,2017-09-19,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-8.6250000000000000
+CRP,2017-09-20,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-3.8750000000000000
+CRP,2017-09-21,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,28.7500000000000000
+CRP,2017-09-22,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-3.5000000000000000
+CRP,2017-09-23,Corpus Christi International Airport,Corpus Christi,United States,6,0,0,6,6,3,-7.3333333333333333
+CRP,2017-09-24,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,-3.8571428571428571
+CRP,2017-09-25,Corpus Christi International Airport,Corpus Christi,United States,7,0,0,7,7,3,-1.5714285714285714
+CRP,2017-09-26,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,1.7500000000000000
+CRP,2017-09-27,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,-6.7500000000000000
+CRP,2017-09-28,Corpus Christi International Airport,Corpus Christi,United States,8,0,0,8,8,3,6.7500000000000000
+HOU,2017-07-28,William P Hobby Airport,Houston,United States,163,1,0,162,145,4,28.1111111111111111
+HOU,2017-07-29,William P Hobby Airport,Houston,United States,134,1,0,133,120,4,10.8345864661654135
+HOU,2017-07-30,William P Hobby Airport,Houston,United States,157,0,0,157,141,4,5.7261146496815287
+HOU,2017-07-31,William P Hobby Airport,Houston,United States,163,2,0,161,148,4,5.8509316770186335
+HOU,2017-08-01,William P Hobby Airport,Houston,United States,163,0,0,163,144,4,5.5398773006134969
+HOU,2017-08-02,William P Hobby Airport,Houston,United States,163,3,2,160,145,4,22.4187500000000000
+HOU,2017-08-03,William P Hobby Airport,Houston,United States,163,4,1,159,142,4,27.0440251572327044
+HOU,2017-08-04,William P Hobby Airport,Houston,United States,163,7,0,156,142,4,40.6346153846153846
+HOU,2017-08-05,William P Hobby Airport,Houston,United States,134,3,1,131,120,4,22.6641221374045802
+HOU,2017-08-06,William P Hobby Airport,Houston,United States,157,4,0,153,143,4,16.6274509803921569
+HOU,2017-08-07,William P Hobby Airport,Houston,United States,163,16,0,147,140,4,40.2993197278911565
+HOU,2017-08-08,William P Hobby Airport,Houston,United States,163,1,0,162,146,4,16.8518518518518519
+HOU,2017-08-09,William P Hobby Airport,Houston,United States,163,3,0,160,146,4,19.4562500000000000
+HOU,2017-08-10,William P Hobby Airport,Houston,United States,163,3,1,161,143,4,20.1428571428571429
+HOU,2017-08-11,William P Hobby Airport,Houston,United States,163,1,0,162,144,4,16.8456790123456790
+HOU,2017-08-12,William P Hobby Airport,Houston,United States,134,0,1,134,123,4,6.6194029850746269
+HOU,2017-08-13,William P Hobby Airport,Houston,United States,157,2,0,155,140,4,11.6709677419354839
+HOU,2017-08-14,William P Hobby Airport,Houston,United States,163,1,0,162,146,4,16.8950617283950617
+HOU,2017-08-15,William P Hobby Airport,Houston,United States,148,2,0,146,126,4,10.0753424657534247
+HOU,2017-08-16,William P Hobby Airport,Houston,United States,152,0,0,152,130,4,8.0131578947368421
+HOU,2017-08-17,William P Hobby Airport,Houston,United States,154,2,1,152,133,4,14.1052631578947368
+HOU,2017-08-18,William P Hobby Airport,Houston,United States,154,0,0,154,133,4,12.0129870129870130
+HOU,2017-08-19,William P Hobby Airport,Houston,United States,129,1,1,128,113,4,4.2500000000000000
+HOU,2017-08-20,William P Hobby Airport,Houston,United States,143,0,0,143,119,4,11.8951048951048951
+HOU,2017-08-21,William P Hobby Airport,Houston,United States,154,1,0,153,132,4,9.3725490196078431
+HOU,2017-08-22,William P Hobby Airport,Houston,United States,152,0,0,152,129,4,5.7565789473684211
+HOU,2017-08-23,William P Hobby Airport,Houston,United States,152,0,0,152,131,4,5.9671052631578947
+HOU,2017-08-24,William P Hobby Airport,Houston,United States,153,1,0,152,132,4,19.8026315789473684
+HOU,2017-08-25,William P Hobby Airport,Houston,United States,153,20,1,133,130,4,15.8796992481203008
+HOU,2017-08-26,William P Hobby Airport,Houston,United States,127,73,1,54,85,4,15.0185185185185185
+HOU,2017-08-27,William P Hobby Airport,Houston,United States,142,142,0,0,94,4,
+HOU,2017-08-28,William P Hobby Airport,Houston,United States,152,152,0,0,42,4,
+HOU,2017-08-29,William P Hobby Airport,Houston,United States,152,152,0,0,50,4,
+HOU,2017-08-30,William P Hobby Airport,Houston,United States,152,152,0,0,69,4,
+HOU,2017-08-31,William P Hobby Airport,Houston,United States,153,150,0,3,45,4,-3.3333333333333333
+HOU,2017-09-01,William P Hobby Airport,Houston,United States,152,145,0,7,98,4,3.1428571428571429
+HOU,2017-09-02,William P Hobby Airport,Houston,United States,107,77,0,30,43,4,13.4666666666666667
+HOU,2017-09-03,William P Hobby Airport,Houston,United States,104,26,0,78,73,3,3.9743589743589744
+HOU,2017-09-04,William P Hobby Airport,Houston,United States,139,55,0,84,83,3,2.5833333333333333
+HOU,2017-09-05,William P Hobby Airport,Houston,United States,150,48,2,102,84,3,5.7549019607843137
+HOU,2017-09-06,William P Hobby Airport,Houston,United States,150,42,0,108,96,3,4.4537037037037037
+HOU,2017-09-07,William P Hobby Airport,Houston,United States,150,1,0,149,125,4,6.8590604026845638
+HOU,2017-09-08,William P Hobby Airport,Houston,United States,149,3,1,146,125,4,14.3082191780821918
+HOU,2017-09-09,William P Hobby Airport,Houston,United States,123,4,0,119,107,4,-0.10084033613445378151
+HOU,2017-09-10,William P Hobby Airport,Houston,United States,139,11,0,128,112,4,2.8750000000000000
+HOU,2017-09-11,William P Hobby Airport,Houston,United States,151,25,1,126,119,4,0.69047619047619047619
+HOU,2017-09-12,William P Hobby Airport,Houston,United States,150,12,0,138,119,3,-0.33333333333333333333
+HOU,2017-09-13,William P Hobby Airport,Houston,United States,150,4,0,146,122,3,3.6712328767123288
+HOU,2017-09-14,William P Hobby Airport,Houston,United States,151,3,2,148,125,4,15.9527027027027027
+HOU,2017-09-15,William P Hobby Airport,Houston,United States,150,0,0,150,126,3,3.1866666666666667
+HOU,2017-09-16,William P Hobby Airport,Houston,United States,124,1,0,123,105,4,2.5365853658536585
+HOU,2017-09-17,William P Hobby Airport,Houston,United States,138,1,0,137,117,4,7.7737226277372263
+HOU,2017-09-18,William P Hobby Airport,Houston,United States,151,2,0,149,129,3,20.9731543624161074
+HOU,2017-09-19,William P Hobby Airport,Houston,United States,150,1,0,149,122,3,6.9127516778523490
+HOU,2017-09-20,William P Hobby Airport,Houston,United States,150,2,0,149,128,3,17.0536912751677852
+HOU,2017-09-21,William P Hobby Airport,Houston,United States,151,1,0,150,127,3,37.3600000000000000
+HOU,2017-09-22,William P Hobby Airport,Houston,United States,150,0,0,150,128,3,5.7000000000000000
+HOU,2017-09-23,William P Hobby Airport,Houston,United States,124,1,0,123,107,4,1.1626016260162602
+HOU,2017-09-24,William P Hobby Airport,Houston,United States,139,3,0,136,118,4,8.7573529411764706
+HOU,2017-09-25,William P Hobby Airport,Houston,United States,151,1,0,150,131,4,5.0666666666666667
+HOU,2017-09-26,William P Hobby Airport,Houston,United States,150,0,0,150,127,3,3.7000000000000000
+HOU,2017-09-27,William P Hobby Airport,Houston,United States,150,2,0,148,128,3,5.0202702702702703
+HOU,2017-09-28,William P Hobby Airport,Houston,United States,151,0,0,151,128,3,14.6158940397350993
+IAH,2017-07-28,George Bush Intercontinental Houston Airport,Houston,United States,393,0,0,393,275,8,7.5139949109414758
+IAH,2017-07-29,George Bush Intercontinental Houston Airport,Houston,United States,326,1,0,325,243,8,4.7723076923076923
+IAH,2017-07-30,George Bush Intercontinental Houston Airport,Houston,United States,376,0,0,376,269,8,0.80053191489361702128
+IAH,2017-07-31,George Bush Intercontinental Houston Airport,Houston,United States,391,0,0,391,270,8,1.7340153452685422
+IAH,2017-08-01,George Bush Intercontinental Houston Airport,Houston,United States,387,0,1,387,272,8,5.1731266149870801
+IAH,2017-08-02,George Bush Intercontinental Houston Airport,Houston,United States,388,4,6,384,275,8,18.9322916666666667
+IAH,2017-08-03,George Bush Intercontinental Houston Airport,Houston,United States,387,2,1,385,276,8,9.4389610389610390
+IAH,2017-08-04,George Bush Intercontinental Houston Airport,Houston,United States,387,4,1,383,271,8,21.5300261096605744
+IAH,2017-08-05,George Bush Intercontinental Houston Airport,Houston,United States,321,1,2,320,243,8,12.8625000000000000
+IAH,2017-08-06,George Bush Intercontinental Houston Airport,Houston,United States,369,3,0,366,263,8,18.4754098360655738
+IAH,2017-08-07,George Bush Intercontinental Houston Airport,Houston,United States,387,26,0,361,270,8,66.6703601108033241
+IAH,2017-08-08,George Bush Intercontinental Houston Airport,Houston,United States,386,0,2,386,270,8,6.5336787564766839
+IAH,2017-08-09,George Bush Intercontinental Houston Airport,Houston,United States,386,0,0,386,267,8,1.9041450777202073
+IAH,2017-08-10,George Bush Intercontinental Houston Airport,Houston,United States,387,2,1,385,267,8,21.7610389610389610
+IAH,2017-08-11,George Bush Intercontinental Houston Airport,Houston,United States,385,1,3,384,276,8,2.9166666666666667
+IAH,2017-08-12,George Bush Intercontinental Houston Airport,Houston,United States,320,0,0,320,238,8,0.95937500000000000000
+IAH,2017-08-13,George Bush Intercontinental Houston Airport,Houston,United States,366,0,0,366,266,8,2.6338797814207650
+IAH,2017-08-14,George Bush Intercontinental Houston Airport,Houston,United States,381,2,2,379,267,8,4.4221635883905013
+IAH,2017-08-15,George Bush Intercontinental Houston Airport,Houston,United States,335,1,0,334,251,8,4.5838323353293413
+IAH,2017-08-16,George Bush Intercontinental Houston Airport,Houston,United States,361,0,0,361,259,8,1.3573407202216066
+IAH,2017-08-17,George Bush Intercontinental Houston Airport,Houston,United States,365,2,0,363,259,8,1.4325068870523416
+IAH,2017-08-18,George Bush Intercontinental Houston Airport,Houston,United States,366,0,0,366,259,8,4.6311475409836066
+IAH,2017-08-19,George Bush Intercontinental Houston Airport,Houston,United States,300,0,1,300,231,8,1.9133333333333333
+IAH,2017-08-20,George Bush Intercontinental Houston Airport,Houston,United States,357,0,1,357,255,8,3.9075630252100840
+IAH,2017-08-21,George Bush Intercontinental Houston Airport,Houston,United States,362,1,1,361,253,8,1.9473684210526316
+IAH,2017-08-22,George Bush Intercontinental Houston Airport,Houston,United States,327,1,4,326,244,8,4.8987730061349693
+IAH,2017-08-23,George Bush Intercontinental Houston Airport,Houston,United States,357,4,0,353,248,8,5.4107648725212465
+IAH,2017-08-24,George Bush Intercontinental Houston Airport,Houston,United States,362,0,1,362,253,8,0.76243093922651933702
+IAH,2017-08-25,George Bush Intercontinental Houston Airport,Houston,United States,364,8,0,356,256,8,1.7752808988764045
+IAH,2017-08-26,George Bush Intercontinental Houston Airport,Houston,United States,290,206,1,84,151,8,70.1190476190476190
+IAH,2017-08-27,George Bush Intercontinental Houston Airport,Houston,United States,351,339,0,12,115,8,140.4166666666666667
+IAH,2017-08-28,George Bush Intercontinental Houston Airport,Houston,United States,360,356,0,4,125,8,616.7500000000000000
+IAH,2017-08-29,George Bush Intercontinental Houston Airport,Houston,United States,322,322,0,0,106,8,
+IAH,2017-08-30,George Bush Intercontinental Houston Airport,Houston,United States,355,352,0,3,104,8,155.6666666666666667
+IAH,2017-08-31,George Bush Intercontinental Houston Airport,Houston,United States,360,312,0,48,132,8,11.3333333333333333
+IAH,2017-09-01,George Bush Intercontinental Houston Airport,Houston,United States,364,256,1,108,147,8,3.9629629629629630
+IAH,2017-09-02,George Bush Intercontinental Houston Airport,Houston,United States,262,120,0,142,157,8,4.0915492957746479
+IAH,2017-09-03,George Bush Intercontinental Houston Airport,Houston,United States,266,94,0,172,175,8,0.08139534883720930233
+IAH,2017-09-04,George Bush Intercontinental Houston Airport,Houston,United States,342,128,0,214,193,8,-0.78037383177570093458
+IAH,2017-09-05,George Bush Intercontinental Houston Airport,Houston,United States,354,119,0,235,195,8,11.9659574468085106
+IAH,2017-09-06,George Bush Intercontinental Houston Airport,Houston,United States,284,1,0,283,218,8,1.4522968197879859
+IAH,2017-09-07,George Bush Intercontinental Houston Airport,Houston,United States,303,4,2,299,214,8,1.0936454849498328
+IAH,2017-09-08,George Bush Intercontinental Houston Airport,Houston,United States,315,10,1,305,224,8,2.5868852459016393
+IAH,2017-09-09,George Bush Intercontinental Houston Airport,Houston,United States,266,23,0,243,197,8,5.3415637860082305
+IAH,2017-09-10,George Bush Intercontinental Houston Airport,Houston,United States,340,31,0,309,234,8,4.5048543689320388
+IAH,2017-09-11,George Bush Intercontinental Houston Airport,Houston,United States,358,41,0,317,231,8,0.54889589905362776025
+IAH,2017-09-12,George Bush Intercontinental Houston Airport,Houston,United States,323,14,0,309,237,8,-1.7572815533980583
+IAH,2017-09-13,George Bush Intercontinental Houston Airport,Houston,United States,327,10,0,317,237,8,5.9842271293375394
+IAH,2017-09-14,George Bush Intercontinental Houston Airport,Houston,United States,364,6,0,358,254,8,2.2374301675977654
+IAH,2017-09-15,George Bush Intercontinental Houston Airport,Houston,United States,360,3,0,357,248,8,3.6330532212885154
+IAH,2017-09-16,George Bush Intercontinental Houston Airport,Houston,United States,268,1,0,267,208,8,2.9925093632958801
+IAH,2017-09-17,George Bush Intercontinental Houston Airport,Houston,United States,341,0,0,341,241,8,1.8328445747800587
+IAH,2017-09-18,George Bush Intercontinental Houston Airport,Houston,United States,359,3,1,356,246,8,19.0983146067415730
+IAH,2017-09-19,George Bush Intercontinental Houston Airport,Houston,United States,325,0,2,325,239,8,1.3230769230769231
+IAH,2017-09-20,George Bush Intercontinental Houston Airport,Houston,United States,328,1,1,327,241,8,6.8318042813455657
+IAH,2017-09-21,George Bush Intercontinental Houston Airport,Houston,United States,364,2,0,362,251,8,12.3342541436464088
+IAH,2017-09-22,George Bush Intercontinental Houston Airport,Houston,United States,363,1,1,362,247,8,0.85911602209944751381
+IAH,2017-09-23,George Bush Intercontinental Houston Airport,Houston,United States,268,1,0,267,207,8,-3.0374531835205993
+IAH,2017-09-24,George Bush Intercontinental Houston Airport,Houston,United States,340,1,2,339,246,8,1.9085545722713864
+IAH,2017-09-25,George Bush Intercontinental Houston Airport,Houston,United States,360,1,0,359,248,8,-0.61559888579387186630
+IAH,2017-09-26,George Bush Intercontinental Houston Airport,Houston,United States,325,1,0,324,241,8,-2.5586419753086420
+IAH,2017-09-27,George Bush Intercontinental Houston Airport,Houston,United States,328,1,0,327,242,8,-0.60244648318042813456
+IAH,2017-09-28,George Bush Intercontinental Houston Airport,Houston,United States,364,1,0,363,248,8,-1.1267217630853994
+LCH,2017-07-28,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-7.0000000000000000
+LCH,2017-07-29,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-9.0000000000000000
+LCH,2017-07-30,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-9.0000000000000000
+LCH,2017-07-31,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-10.6666666666666667
+LCH,2017-08-01,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-13.0000000000000000
+LCH,2017-08-02,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-9.0000000000000000
+LCH,2017-08-03,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-11.0000000000000000
+LCH,2017-08-04,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-10.3333333333333333
+LCH,2017-08-05,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-8.0000000000000000
+LCH,2017-08-06,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-14.6666666666666667
+LCH,2017-08-07,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,39.0000000000000000
+LCH,2017-08-08,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-12.0000000000000000
+LCH,2017-08-09,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-8.0000000000000000
+LCH,2017-08-10,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-11.0000000000000000
+LCH,2017-08-11,Lake Charles Regional Airport,Lake Charles,United States,3,1,0,2,3,1,-11.0000000000000000
+LCH,2017-08-12,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-8.0000000000000000
+LCH,2017-08-13,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-15.0000000000000000
+LCH,2017-08-14,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,2,1,-11.6666666666666667
+LCH,2017-08-15,Lake Charles Regional Airport,Lake Charles,United States,2,0,0,2,2,1,-13.0000000000000000
+LCH,2017-08-16,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-12.3333333333333333
+LCH,2017-08-17,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-11.3333333333333333
+LCH,2017-08-18,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,93.3333333333333333
+LCH,2017-08-19,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-13.0000000000000000
+LCH,2017-08-20,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-12.0000000000000000
+LCH,2017-08-21,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-11.6666666666666667
+LCH,2017-08-22,Lake Charles Regional Airport,Lake Charles,United States,2,0,0,2,2,1,-13.5000000000000000
+LCH,2017-08-23,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-10.0000000000000000
+LCH,2017-08-24,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,43.3333333333333333
+LCH,2017-08-25,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-9.3333333333333333
+LCH,2017-08-26,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-15.0000000000000000
+LCH,2017-08-27,Lake Charles Regional Airport,Lake Charles,United States,3,3,0,0,3,1,
+LCH,2017-08-28,Lake Charles Regional Airport,Lake Charles,United States,3,3,0,0,3,1,
+LCH,2017-08-29,Lake Charles Regional Airport,Lake Charles,United States,2,2,0,0,2,1,
+LCH,2017-08-30,Lake Charles Regional Airport,Lake Charles,United States,3,3,0,0,3,1,
+LCH,2017-08-31,Lake Charles Regional Airport,Lake Charles,United States,3,3,0,0,3,1,
+LCH,2017-09-01,Lake Charles Regional Airport,Lake Charles,United States,3,3,0,0,3,1,
+LCH,2017-09-02,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-4.0000000000000000
+LCH,2017-09-03,Lake Charles Regional Airport,Lake Charles,United States,2,1,0,1,2,1,-5.0000000000000000
+LCH,2017-09-04,Lake Charles Regional Airport,Lake Charles,United States,2,1,0,1,1,1,-10.0000000000000000
+LCH,2017-09-05,Lake Charles Regional Airport,Lake Charles,United States,3,3,0,0,1,1,
+LCH,2017-09-06,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-11.0000000000000000
+LCH,2017-09-07,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,2,1,132.6666666666666667
+LCH,2017-09-08,Lake Charles Regional Airport,Lake Charles,United States,2,0,0,2,2,1,-7.5000000000000000
+LCH,2017-09-09,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-9.0000000000000000
+LCH,2017-09-10,Lake Charles Regional Airport,Lake Charles,United States,2,0,0,2,2,1,-7.0000000000000000
+LCH,2017-09-11,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-2.0000000000000000
+LCH,2017-09-12,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-12.6666666666666667
+LCH,2017-09-13,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-10.6666666666666667
+LCH,2017-09-14,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-12.0000000000000000
+LCH,2017-09-15,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,82.3333333333333333
+LCH,2017-09-16,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-9.0000000000000000
+LCH,2017-09-17,Lake Charles Regional Airport,Lake Charles,United States,2,0,0,2,2,1,-10.0000000000000000
+LCH,2017-09-18,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-9.6666666666666667
+LCH,2017-09-19,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-10.6666666666666667
+LCH,2017-09-20,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-5.3333333333333333
+LCH,2017-09-21,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,26.6666666666666667
+LCH,2017-09-22,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-14.6666666666666667
+LCH,2017-09-23,Lake Charles Regional Airport,Lake Charles,United States,1,0,0,1,1,1,-10.0000000000000000
+LCH,2017-09-24,Lake Charles Regional Airport,Lake Charles,United States,2,0,0,2,2,1,-8.5000000000000000
+LCH,2017-09-25,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-8.0000000000000000
+LCH,2017-09-26,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-7.6666666666666667
+LCH,2017-09-27,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-10.0000000000000000
+LCH,2017-09-28,Lake Charles Regional Airport,Lake Charles,United States,3,0,0,3,3,1,-0.66666666666666666667

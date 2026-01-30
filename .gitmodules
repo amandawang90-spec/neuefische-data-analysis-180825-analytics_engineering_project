@@ -1,3 +1,0 @@
-[submodule "dbt_project"]
-	path = dbt_project
-	url = git@github.com:amandawang90-spec/dbt_analytics-engineering-project.git

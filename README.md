@@ -172,7 +172,7 @@ Analysis-ready, aggregated datasets for reporting and dashboards:
 - **Weather-Flight Correlations** — strong correlation identified between adverse weather parameters and flight performance metrics
 - **Airport Comparison** — variation in weather impact severity across the 5 airports, identifying which airports were most affected and why
 
-> 📝 Detailed findings and visualisations are available in the EDA notebook and technical presentation.
+> 📝 Detailed findings and visualisations are available in the report and technical presentation.
 
 ---
 

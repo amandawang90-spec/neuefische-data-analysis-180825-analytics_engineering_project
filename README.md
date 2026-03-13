@@ -1,86 +1,204 @@
-<center><h2> Project <br><h1>Weather and Flights with SQL, an API and DBT</center>
+# Flight & Weather Analytics — Hurricane Harvey
 
-It's project time again!  
-In this project you will combine your Python, SQL, API and dbt skills and use them in combination with each other.  
+## 📌 Project Overview
 
-## Objectives
-As we have learned, the two main tools of Data Analysts are SQL and Python. In the last lectures and exercises, you have learned 
+This project investigates how Hurricane Harvey's weather conditions impacted flight performance across 5 US airports — analysing the relationship between weather parameters and flight cancellations, delays and diversions.
 
-- how to use SQL
-- retrieve data from an API and import it into a database
-- transform it into insightful tables
-- and get data from a database into a pandas dataframe
+Flight and weather data were extracted from public sources, loaded into a PostgreSQL database and transformed using a full 3-layer dbt pipeline. Findings were explored through EDA and delivered via an interactive Tableau dashboard and technical presentation.
 
-And now you should do it all together.
+---
 
+## 🛠️ Tools & Tech Stack
 
-## Scenario Briefing
-We want you as a Data Analyst to keep track of accumulated flights data in combination with weather data. 
+| Tool | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas | Data wrangling, cleaning and EDA |
+| SQLAlchemy | Python-PostgreSQL database connection |
+| PostgreSQL | Relational database for storing raw and transformed data |
+| AWS RDS | Cloud-hosted PostgreSQL instance |
+| dbt | Modular, testable transformation pipeline (staging → prep → mart) |
+| Meteostat API | Weather data retrieval |
+| Matplotlib | Data visualisation |
+| Seaborn | Statistical visualisation |
+| Jupyter Notebooks | Interactive analysis environment |
+| GitHub | Version control |
 
-Your task is to find a situation where the weather conditions have impacted flight performance and provide insights on how different weather conditions affect flights in various cities / airports.
+---
 
-## What you need
+## 🗂️ Data Sources
 
-- a weather event in the US and the **time period** for data
-- **flight data** for the time period and affected airports
-- **weather data** for the time period and for the weather stations at the affected airports
+| Source | Description | Files |
+|---|---|---|
+| **BTS Transtats Portal** | Flight on-time performance data including cancellations, delays and diversions | `harvey_flights_all.csv` |
+| **Meteostat API** | Historical hourly and daily weather observations for airport weather stations | `harvey_weather_hourly_raw_data.csv`, `harvey_weather_daily_raw_data.csv` |
+| **Airport Metadata** | Airport details including location, region and timezone | `airports.csv` |
 
-![](images/PIREPs-featured.jpg)  
+### Flight Data Download Process
+1. Visit https://transtats.bts.gov/PREZIP/
+2. Select the desired time period covering the Hurricane Harvey event
+3. Download ZIP files named `On_Time_Reporting_Carrier_On_Time_Performance_1987_present_####_##.zip`
+4. Extract CSV files into the `downloads/extracted/` folder
+5. Run the data loading notebook to import into PostgreSQL
 
-## Setting-up working environment
+### Meteostat Weather Data Retrieval Process
 
-- In our Database, you will work in your own schema - as done previously
+Meteostat is accessed via **RapidAPI** and requires an API key included in request headers:
+```
+x-rapidapi-key: YOUR_API_KEY
+x-rapidapi-host: meteostat.p.rapidapi.com
+```
 
-​	**Create a new project GitHub repository from scratch**
+Two endpoints were used:
 
-#### This repo will contain two things:
-- Python: retrieving the data from sources and loading it to the database via Jupyter notebooks, as seen during the analytics engineering lectures
-- dbt: initialise the repo as a new dbt project repository, so it will also hold the dbt project files (yml files, sql model files etc.)  
-  
-So, it will store all your development, experiments, analysis and visualizations. Organize your repo with folders, notebooks and sql files.
-4. Check your `.gitignore` in order to avoid pushing credentials to GitHub. 
+| Endpoint | Max Range | Required Parameters | Key Fields |
+|---|---|---|---|
+| `GET /point/hourly` | 30 days per request | `lat`, `lon`, `start`, `end`, `tz` | `temp`, `dwpt`, `rhum`, `prcp` |
+| `GET /point/daily` | 10 years per request | `lat`, `lon`, `start`, `end` | `tavg`, `tmin`, `tmax`, `prcp` |
 
-## Task Steps in Detail
-1. Select a historical weather event that occurred in the United States within the past 30 years that you believe would have led to the cancellation of flights. Research online. Based on the time period when the weather event occurred, determine which timeframe for flight data would best reflect both regular traffic and the associated irregularities.  
+**Implementation example:**
+```python
+import requests
 
-2. Retrieve flight data as described in [fligths_data_wrangling.ipynb](fligths_data_wrangling.ipynb) and import it into the PostgreSQL database:  
-     **a.** **`To Do:`** specify period  
-     **b.** download and clean data `(pre-coded)`  
-     **c.** **`To Do:`** Reduce your dataframe to include 3-5 origin airports (check if they have weather stations here: https://meteostat.net/en/)  
-     **d.** **`To Do:`** Connect to database and import the flights data as a table in your schema.
+url = "https://meteostat.p.rapidapi.com/point/daily"
 
-     **e.** From the `airports` table in schema `public` filter the relevant airports and use the result set to create a new table in your schema. (or you copy the whole `airports` table)
+querystring = {
+    "lat": "40.7128",
+    "lon": "-74.0060",
+    "start": "2017-08-01",
+    "end": "2017-09-30"
+}
 
-3. As next step, get historical weather data using the [Meteostat API](https://dev.meteostat.net/api/point/daily.html#endpoint).   
-     Based on the notebooks from our API lectures `meteostat_daily_fromAPI_toDB_lecture.ipynb`  and  `meteostat_hourly_fromAPI_toDB_lecture.ipynb` develop **new notebook(s)** to make API Calls to retrieve the necessary data, and to push it to your schema in our database. Up to you whether you want to use API endpoints for hourly or daily weather.  
-     💡**Hint:** if the period you selected for the weather event is only a few days long, go for the **hourly data**. It gives you more granularity.
+headers = {
+    "x-rapidapi-key": "YOUR_API_KEY",
+    "x-rapidapi-host": "meteostat.p.rapidapi.com"
+}
 
-4. Using **dbt** transform the original data to insightful tables which will allow you to visualize flight events and weather changes over time, to summarize useful statistics in (e.g. to compare regular flight traffic averages with the metrics during the weather extremes)  
-   💡**Hint:** actually you can use the existing yml files and staging prep models from our lecture. You might need to update the raw table names if you named them differently. 
+response = requests.get(url, headers=headers, params=querystring)
+data = response.json()
+print(data['data'])
+```
 
-5. In a Jupyter notebook, use SQLAlchemy to retrieve data from database tables and store it in pandas DataFrames.
+> 💡 Coordinates (`lat`, `lon`) correspond to the nearest weather station to each airport. Meteostat provides full documentation on table structure, column definitions and data types.
 
-6. With pandas you have multiple options:
+---
 
-     **a.** Perform a basic EDA on the data.  
-     **b.** Come up with three different hypotheses regarding your available data. You could ask questions like 
+## 🏗️ dbt Pipeline Architecture
 
-     - "Can we see the weather event in the weather data?" 
-     - "Can we see the weather event in the flights data?"
-     - "Can we see a correlation between the data?"
-     - "Can we see anything unusual? Any anomalies?"
-     - ...
+The dbt pipeline follows a full 3-layer architecture:
 
-     **c.** Go deeper into your hypotheses (perhaps linking dep_delay to weather) and clearly outline your findings (either that everything is as expected or any unexpected results).  
-     
-     **d.** create visualizations reflecting your findings. (doesn't need to be many. Sometimes 1 or 2 charts are very insightful.)
+### Staging Layer (`harvey_stg_*`)
+First layer after raw sources — flattens, standardises and prepares clean canonical tables:
+- `harvey_stg_flights` — canonical flight table combining flights and airport info
+- `harvey_stg_weather_hourly` — flattened hourly weather data
+- `harvey_stg_weather_daily` — flattened daily weather data
+- `harvey_stg_airports` — standardised airport metadata
 
+### Prep Layer (`harvey_prep_*`)
+Enriches staging data with derived metrics and temporal attributes:
+- `harvey_prep_flights` — all flights with derived metrics (distance km, delay intervals, temporal dimensions)
+- `harvey_prep_departure_flights` — departure flights only
+- `harvey_prep_arrival_flights` — arrival flights only
+- `harvey_prep_weather_hourly` — hourly weather with temporal attributes
+- `harvey_prep_weather_daily` — daily weather aggregated from hourly
 
-### Deliverables
-1. Jupyter notebook containing the loading and the cleaning of the flights data and the data import into the database.
-2. Jupyter notebook with calls to the meteostat API and the data import into the database.
-4. Jupyter notebook with EDA of weather data and flight traffic. Investigate and analyze the relationship between a specific weather event (which you’ll define) and any irregularities in flight traffic. Be sure to include relevant visualizations to support your findings.
-5. max(!) ~10-minutes technical presentation (eg. via google slides) to your colleagues, presenting the results of your data exploration and answering your hypotheses.
+### Mart Layer (`harvey_mart_*`)
+Analysis-ready, aggregated datasets for reporting and dashboards:
+- **Flight Performance** — hourly and daily aggregations by airport (departures & arrivals)
+- **Flight × Weather Integration** — combined flight and weather metrics for correlation analysis
+- **Route Statistics** — aggregated metrics by origin-destination routes
+- **Weather Aggregations** — hourly to daily weather summaries
 
-**Keep in mind that your API calls are limited!**  
-**When possible, separate code calling the API from other code working on the data.**
+### dbt Features
+- **Testing** — not-null, unique and logical tests applied to key fields
+- **Documentation** — all models and columns documented in `schema.yml`
+- **Modular Design** — reusable models organised across layers
+
+---
+
+## ▶️ How to Run the Project
+
+1. **Clone the repository**
+   ```bash
+   git clone <your-repo-url>
+   cd flight-weather-analytics-harvey
+   ```
+
+2. **Install Python dependencies**
+   ```bash
+   pip install pandas sqlalchemy psycopg2 jupyter meteostat python-dotenv
+   ```
+
+3. **Set up environment variables**
+   - Create a `.env` file with your PostgreSQL credentials and RapidAPI key:
+     ```
+     DB_HOST=your_host
+     DB_NAME=your_database
+     DB_USER=your_user
+     DB_PASSWORD=your_password
+     RAPIDAPI_KEY=your_rapidapi_key
+     ```
+   - Never push credentials to GitHub (listed in `.gitignore`)
+
+4. **Download flight data**
+   - Visit https://transtats.bts.gov/PREZIP/
+   - Download the relevant ZIP files for the Hurricane Harvey period
+   - Extract CSV files into `downloads/extracted/`
+
+5. **Retrieve weather data via Meteostat API**
+   - Sign up for a RapidAPI key at https://meteostat.net/en/
+   - Identify the coordinates (`lat`, `lon`) of the nearest weather stations to each of the 5 airports
+   - Run `02_weather_api.ipynb` to extract hourly and daily weather data and load into PostgreSQL
+   - Note: hourly requests are limited to 30 days per API call
+
+6. **Run the notebooks in order**
+   - `01_flights_data_wrangling.ipynb` — load and clean flight data into PostgreSQL
+   - `02_weather_api.ipynb` — retrieve weather data via Meteostat API and load into PostgreSQL
+   - `03_eda.ipynb` — exploratory data analysis and visualisation
+
+7. **Run the dbt pipeline**
+   ```bash
+   cd dbt/
+   dbt run
+   dbt test
+   ```
+
+---
+
+## 📈 Key Findings & Insights
+
+- **Weather Impact on Airports** — investigated how Hurricane Harvey's weather conditions (precipitation, wind speed, pressure) directly affected flight cancellations, delays and diversions across the 5 airports
+- **Flight Cancellation Rates** — significant spike in cancellation rates observed during the hurricane period compared to baseline traffic
+- **Weather-Flight Correlations** — strong correlation identified between adverse weather parameters and flight performance metrics
+- **Airport Comparison** — variation in weather impact severity across the 5 airports, identifying which airports were most affected and why
+
+> 📝 Detailed findings and visualisations are available in the EDA notebook and technical presentation.
+
+---
+
+## 📁 Project Structure
+
+```
+flight-weather-analytics-harvey/
+│
+├── downloads/
+│   └── extracted/             # Raw flight CSV files (not pushed to GitHub)
+├── notebooks/
+│   ├── 01_flights_data_wrangling.ipynb   # Flight data loading & cleaning
+│   ├── 02_weather_api_daily.ipynb        # Meteostat API calls & data loading
+│   ├── 04_weather_api_hourly.ipynb 
+│   └── 03_eda.ipynb                      # EDA, visualisation & findings
+├── dbt/
+│   ├── models/
+│   │   ├── staging/           # harvey_stg_* models
+│   │   ├── prep/              # harvey_prep_* models
+│   │   └── mart/              # harvey_mart_* models
+│   ├── schema.yml             # Model documentation and tests
+│   └── dbt_project.yml        # dbt project configuration
+├── report/                    # Technical presentation (Google Slides)
+├── .env                       # Database credentials (not pushed to GitHub)
+├── .gitignore
+└── README.md
+```
+
+---
